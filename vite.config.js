@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/naedhiahmokessadella/praktekweb7/',
+  base: '/TEKWEB-P7/',
   plugins: [
     react(),
     tailwindcss(),
